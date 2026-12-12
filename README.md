@@ -9,7 +9,7 @@ Projemiz doğrultusunda şu üç adım izlenmiştir:
 SÜRÜM                     DOSYA ADI             DOSYA BOYUTU     FARK
 *Sembollü                 radarhizasim.exe      132.173 byte     
 *Sembolsüz                radar_sembolsuz.exe   16.896 byte      %87 oranında dosya boyutu küçülmesi.
-
+'''
 Sembollü (strip uygulanmamış) dosyada bunlar görülürken:
 0000000000401530 T cezahesapla
 000000000040157d T radarkontrol
