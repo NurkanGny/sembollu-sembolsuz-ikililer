@@ -19,9 +19,10 @@ Projemiz doğrultusunda şu üç adım izlenmiştir:
 ## 2. DOSYA BOYUTU KARŞILAŞTIRMASI
 
 | SÜRÜM | DOSYA ADI | DOSYA BOYUTU |
-|:---|:---|---:|---:|
+|:---|:---|---:|
 | Sembollü | `radarhizasim.exe` | 132.173 byte |
-| Sembolsüz | `radar_sembolsuz.exe` | 16.896 byte | 
+| Sembolsüz | `radar_sembolsuz.exe` | 16.896 byte |
+
 Görüldüğü üzere, sembollü ve sembolsüz `.exe` dosyaları arasında %87.2 oranında bir boyut farkı bulunmaktadır. `strip --strip-all` komutuyla sembollerden arındırma işlemi gerçekleştirildiğinde dosya boyutunda önemli ölçüde küçülme sağlanmaktadır.
 
 ---
