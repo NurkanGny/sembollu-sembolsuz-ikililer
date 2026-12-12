@@ -62,6 +62,5 @@ Bu projemiz, derlenmiş ikili dosyalarda sembol tablolarının hem dosya boyutu 
 
 <div align="center">
 
-**C PROGRAMLAMA • BINARY ANALYSIS • SYMBOL TABLES**
 
 </div>
