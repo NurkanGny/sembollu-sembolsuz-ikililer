@@ -1,4 +1,3 @@
-```
 # Sembollü ve Sembolsüz İkililer
 ## Proje Özeti: Ne Yaptık ve Neyi İnceledik?
 Bu projede, C diliyle yazdığımız basit bir hız radarı ve ceza hesaplama simülasyonunu (`radarhizasim.c`) derleyerek ikili (executable) dosyaların içindeki **sembol tablolarının** nasıl çalıştığını ve silindiğinde ne değiştiğini uygulamalı olarak inceledik.
@@ -18,7 +17,7 @@ Sembollü (strip uygulanmamış) dosyada bunlar görülürken:
 0000000000403010 D hizsiniri
 0000000000407030 B cezasayisi
 0000000000407034 B toplamceza
-```
+
 strip --strip-all uygulandıktan sonra sembolsüz dosya üzerinde nm çalıştırıldığında ise:
 no symbols
 ile karşılaşmaktayız.
